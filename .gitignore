@@ -1,0 +1,12 @@
+.ai-cache/
+examples/hello
+examples/math
+examples/tools
+examples/agent
+examples/codegen
+tests/test_ai
+*.o
+*.exe
+*.out
+*.dSYM
+.DS_Store
